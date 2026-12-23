@@ -1,4 +1,4 @@
-🌸 Week 3 – Iris Flower Clustering Using K-Means
+# Week 3 – Iris Flower Clustering Using K-Means
 
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Unsupervised-orange)
@@ -122,4 +122,4 @@ Successfully implemented an unsupervised machine learning pipeline using K-Means
 
 ---
 
-**Part of the BEESKILLED Machine Learning & AI Internship.** 🐝
+**Part of the BEESKILLED Machine Learning & AI Internship.** 
